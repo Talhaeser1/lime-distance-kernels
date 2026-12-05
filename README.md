@@ -6,3 +6,4 @@ Paper for the 5th MEETCON-FUTURE International Congress (2026). Abstract submitt
 
 - [bildiri_EN.md](bildiri_EN.md) — English full text (draft)
 - [bildiri_TR.md](bildiri_TR.md) — Türkçe tam metin (taslak)
+- [kaynaklar/](kaynaklar/) — references (17) with DOI links and BibTeX
